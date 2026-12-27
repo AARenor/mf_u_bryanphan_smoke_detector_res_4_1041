@@ -12,6 +12,12 @@ From the repository root, run:
 MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
+Alternatively, with `MAKEFUN_OUTPUT_DIR` unset:
+
+```sh
+OUTPUT_DIR=out python3 main.py
+```
+
 The program creates the requested directory when necessary and writes `entry.txt` there, so this command produces `out/entry.txt`. `MAKEFUN_OUTPUT_DIR` takes precedence; when it is unset, `OUTPUT_DIR` can select the directory, and the default is `/output`.
 
 The file contains the single review line encoded as UTF-8. It has no trailing newline or other added bytes. The character count is printed to standard error.
